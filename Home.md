@@ -7,3 +7,5 @@ the structure of the tree is as follows:
 * base -- publicly released enabling used as part of "production" kernels common to vertical OS stacks such as Yocto and Android for now. This "base" branch is intended to feed some of yocto's BSP kernels and contains no Android related patches.
 
 These branches are to be non-rebasing after the initial posting and structuring is sorted out, and will be sustained with security fixes through the end of community support of linux-4.9.y.  
+
+There will also be branches under the "experimental" namespace.  These are rebasing and sometimes temporary branches used for testing and collaboration before cutting the non-rebasing version.
