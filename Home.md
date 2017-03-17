@@ -10,6 +10,6 @@ The non-experimental branches are to be non-rebasing after the initial posting a
 
 There will also be branches under the "experimental" namespace.  These are rebasing and sometimes temporary branches used for testing and collaboration before cutting the non-rebasing version.
 * experimental/* -- contains branches that will be removed or rebased without warning.
-* experimental/base -- initial test version of base but needs to be rebased after porting the 50 patches to the latest RC and then back ported.
 * experimental/4.4-origin -- the source of the changes cherry-picked into experimental/base.
+* experimental/base-new-drm -- test version of base with updated DRM patches back ported. 
 
