@@ -2,6 +2,8 @@ Welcome to the linux-intel-4.9 wiki!
 
 the linux-intel-4.9 kernel tree is a production or vendor tree that contains enabling for Intel CPU's that may be up-streamed in a newer kernel version.
 
+**these kernels are currently have been tested on Broxton / Apollo Lake SOC based platforms.**
+
 the structure of the tree will be as follows:
 * master -- mirror of linux-stable/linux-4.9.y branch.
 * base -- publicly released enabling used as part of "production" kernels common to vertical OS stacks such as Yocto and Android for now. This "base" branch is intended to feed some of yocto's BSP kernels and contains no Android related patches.  Almost all the patches in base are to be backports from an upstream tracking tree.
