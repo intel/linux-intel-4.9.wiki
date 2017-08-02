@@ -6,4 +6,4 @@
 
 # Updates:
 
-•Security Fix
+•Security updates
