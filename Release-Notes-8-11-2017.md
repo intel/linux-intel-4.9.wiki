@@ -1,6 +1,6 @@
 # Release Notes (8/11/2017):
-- base    :  f764339afc5dcd0c572f9861142bef6279586b0d
-- base-rt :  689b13987e454e092363e8cfc73a8846c9fb73c5
+- base    :  c72ec17d1007e232f4f8a6b7bc0a66f024068657
+- base-rt :  efaffe7c215fe464ef9d3d15f9b0512d53e3504e
 
 ## Updates:
 - DRM updates
