@@ -1,6 +1,6 @@
 # Release Notes (02/06/2018)-2018w06.2-180738
-- base    : 313fccf27beced47f4c8f7171462c369ae86ba53
-- base-rt : e46a9efe27b86cc763f29837314977e047be8be4
+- base    : 24058f52685b9e7c27d438eab4cf8959e328a24d
+- base-rt : 4b135abfcc6f6754d7464eb106e8dc8b6bb05081
 
 ## Updates:
 - 4.9/security
